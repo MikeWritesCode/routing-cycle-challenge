@@ -1,0 +1,6 @@
+Strategy: O(1) memory via External Merge Sort. 
+Step 1: Chunk & sort file by claim_id to temp disk. 
+Step 2: Stream-merge chunks, grouping edges per claim. 
+Step 3: Run DFS cycle detection per graph. O(V+E) ensures speed scales linearly with Vertices+Edges.
+Trade-off: Solves RAM bloat but adds Disk I/O latency. 
+Future: 'User Shadow' anomaly logging for revenue leakage to be expanded once codes are known.
